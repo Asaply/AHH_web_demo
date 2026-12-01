@@ -31,7 +31,7 @@ largo) + `01-sm.jpg` (720 px), y se registran en `src/data/site.ts` con
 
 ## Pendientes de entrega del cliente
 
-- Fotos del Terreno en Av. Homero (solo hay un plano escaneado)
+- Fotos del Terreno en Av. Homero (por ahora solo se muestra el plano catastral)
 - Video `casa_leones.mp4` (Drive › Video › Leones, 965 MB: comprimir antes de usar)
 - Set de antes/después de remodelaciones con calidad para web
 

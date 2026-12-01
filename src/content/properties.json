@@ -273,7 +273,9 @@
       }
     ],
     "photoDir": "/img/propiedades/terreno-homero",
-    "photos": []
+    "photos": [
+      "01"
+    ]
   },
   {
     "slug": "casa-los-leones-etapa-4",

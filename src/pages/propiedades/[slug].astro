@@ -81,7 +81,17 @@ const delays = ['', 'reveal-delay-1', 'reveal-delay-2'];
     <div class="max-w-[88rem] mx-auto px-6 lg:px-10">
 
       <!-- Galería -->
-      {photos.length > 0 ? (
+      {photos.length === 1 ? (
+        // Una sola imagen va completa: la rejilla la recortaría (p. ej. un plano).
+        <button
+          type="button"
+          data-gallery-open={0}
+          class="reveal block w-full max-w-5xl mx-auto mb-12 rounded-[14px] overflow-hidden cursor-zoom-in"
+          aria-label={`Ampliar foto de ${p.name}`}
+        >
+          <img src={photos[0].full} alt={`Foto de ${p.name}`} class="block w-full h-auto" />
+        </button>
+      ) : photos.length > 0 ? (
         <div class="reveal grid grid-cols-2 lg:grid-cols-4 lg:grid-rows-2 gap-2 sm:gap-3 rounded-[14px] overflow-hidden mb-12 lg:h-[34rem]">
           {photos.slice(0, 5).map((ph, i) => (
             <button
