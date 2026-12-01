@@ -87,7 +87,7 @@
       },
       {
         "label": "Visitas",
-        "value": "Con cita, cualquier día y hora (1 día de anticipación)"
+        "value": "Con cita, de lunes a sábado en horario de oficina (1 día de anticipación)"
       }
     ],
     "photoDir": "/img/propiedades/cittanova-1",
@@ -183,7 +183,7 @@
       },
       {
         "label": "Visitas",
-        "value": "Con cita, cualquier día y hora (1 día de anticipación)"
+        "value": "Con cita, de lunes a sábado en horario de oficina (1 día de anticipación)"
       }
     ],
     "photoDir": "/img/propiedades/alleza-boreal",
@@ -355,7 +355,7 @@
       },
       {
         "label": "Visitas",
-        "value": "Con cita, cualquier día y hora (1 día de anticipación)"
+        "value": "Con cita, de lunes a sábado en horario de oficina (1 día de anticipación)"
       }
     ],
     "photoDir": "/img/propiedades/leones-etapa-4",
