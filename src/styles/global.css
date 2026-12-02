@@ -338,6 +338,9 @@
     background-position: center;
   }
 
+  /* Encuadre: en tarjetas anchas el centrado corta a quienes están en la azotea. */
+  .media[style*="servicio-ampliaciones"] { background-position: center 20%; }
+
   /* ─── WhatsApp Float ─── */
   .whatsapp-float {
     position: fixed;

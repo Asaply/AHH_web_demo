@@ -11,7 +11,7 @@
       "Estructura, cimbra y losas",
       "Albañilería y cerramientos"
     ],
-    "image": "/img/servicio-construccion.jpg",
+    "image": "/img/servicio-construccion.webp",
     "icon": "home"
   },
   {
@@ -26,7 +26,7 @@
       "Carpintería, cancelería y tablaroca",
       "Yeso y acabados finos"
     ],
-    "image": "/img/servicio-remodelacion.jpg",
+    "image": "/img/servicio-remodelacion.webp",
     "icon": "brush"
   },
   {
@@ -41,7 +41,7 @@
       "Techumbres y cubiertas",
       "Terrazas, cocheras y exteriores"
     ],
-    "image": "/img/servicio-ampliaciones.jpg",
+    "image": "/img/servicio-ampliaciones.webp",
     "icon": "blueprint"
   },
   {
@@ -56,7 +56,7 @@
       "Plomería e instalación eléctrica",
       "Mantenimiento general de inmuebles"
     ],
-    "image": "/img/servicio-mantenimiento.jpg",
+    "image": "/img/servicio-mantenimiento.webp",
     "icon": "helmet"
   }
 ]

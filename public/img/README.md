@@ -12,11 +12,11 @@ muestra el degradado oscuro de `.media` / `.hero-media` en su lugar (sin errores
 - hero-contacto.jpg
 - cta-band.jpg          (banda de llamada a la acción, interiores oscuros)
 
-## Servicios (4:3, mín. 800×600)
-- servicio-construccion.jpg
-- servicio-remodelacion.jpg
-- servicio-ampliaciones.jpg
-- servicio-mantenimiento.jpg
+## Servicios (3:2, 1200×800, WebP; ilustrativas, no presentar como obra de AHH)
+- servicio-construccion.webp
+- servicio-remodelacion.webp
+- servicio-ampliaciones.webp
+- servicio-mantenimiento.webp
 
 ## Fotos de obra propia
 
